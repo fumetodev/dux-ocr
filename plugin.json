@@ -1,0 +1,32 @@
+{
+    "id": "duxOcr",
+    "name": "Dux OCR",
+    "description": "Extract text from screen regions, windows, the clipboard or image files with PaddleOCR PP-OCRv6 (small), running locally on the CPU",
+    "version": "1.0.0",
+    "license": "MIT",
+    "author": "FumetoDev",
+    "icon": "document_scanner",
+    "type": "composite",
+    "capabilities": [
+        "dankbar-widget",
+        "daemon",
+        "ocr",
+        "clipboard"
+    ],
+    "components": {
+        "daemon": "./DuxOcrService.qml",
+        "widget": "./DuxOcrWidget.qml"
+    },
+    "settings": "./DuxOcrSettings.qml",
+    "requires_dms": ">=1.5.0",
+    "requires": [
+        "python3",
+        "wl-clipboard"
+    ],
+    "permissions": [
+        "settings_read",
+        "settings_write",
+        "process",
+        "network"
+    ]
+}
